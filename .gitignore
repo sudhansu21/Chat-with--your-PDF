@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+
+# Data directories (don't commit user data)
+data/uploads/*
+data/vector_db/*
+data/processed/*
+
+# Keep directory structure
+!data/uploads/.gitkeep
+!data/vector_db/.gitkeep
+!data/processed/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test outputs
+tests/*.pdf
+
+# Backup files
+*.bak
+*.backup
